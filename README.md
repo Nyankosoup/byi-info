@@ -1,2 +1,50 @@
-# byi-info-For-pt-
-Yes bro yes 
+# no pants no shoe no service??
+<p align="left">
+<img width="736" height="592" alt="IMG_2509" src="https://github.com/user-attachments/assets/2ff76a88-ebb1-4d0c-aec9-b9f71404ef18" />
+
+
+## pee tee PPEEEEE
+<p align="left">
+I’m sometimes/mostly offtab, but cuddles are VERY, VERY ALLOWEDDDD (comfort cuddles!!). Go ahead!! You can still cuddle me when I’m on “IWEC,” “IWVEC,” “IWC,” “DNIUP/PARTY,” “DNIUF/DNIUC,” or anything similar to DNI. Just DO NOT interact if I’m on one of my DNI statuses
+<p align="left">
+
+<p align="left">
+Alsouhhhh, I BITE. Interact with caution / EXTREME caution, especially when I’m not in the mood. If you’re gonna cuddle, please don’t ask I don’t mind at all! But if you see me with friends ask them if they’re comfortable first (even tho they have ch yea)
+<p align="left">
+
+<p align="left">
+Whatever, just don’t be weird with me. And please don’t h*mp me unless we’re friends, or I will FREAKING hide/block your butt off. My Wi-Fi is always bad...... but <b>NOT</b> always. So it’s okay.
+<p align="left">
+
+<p align="left">
+(hm: i don't use dnk, dnt, dnc*, smth like that so feel free to do ANYTHING (except hmpinh) !! okay. i find covering comforting cuz wht you tryna do brah. are you protecting me. ohhh if you do. ohhhhh. im flattered. you're making me blush(DO NOT TAKE THIS SERIOUSLY PLEASE).)
+<p align="left">
+________
+<p align="left">
+Don’t send invites unless I want to RP, hang out, or we’re friends. DO NOT send friend requests unless we’ve interacted before. I’m a bit of an ambivert, but I can be awkward in social settings. it depends on my mood. I might seem okay at first, but if I get a little too quiet, my social battery starts draining really fast. Just let me have my sweet time gentlemens!
+<p align="left">
+________
+<p align="left">
+im spotted under bakery (cuddling w bear heh. haha ahahahahahahah HAH hi bear!), the pumpkin patch/farm (spooky month area), docks and library, in UT/DR fandom.. im just. 
+everywhere what so ever. im out of here 
+
+## info freeking ez
+
+Axel o Bunny , Asexual Femboy (do not s3xualize me or anyting bad like that please im uncomfortable with it) , Neoprns (bun (bunny pronouns)/they/he) , eng-indonesian im currently learning Japanese bear with me hi. im very shy and timid towadds peopl!! treat me with care! thanks
+<p align="left">
+ 
+<p align="left">
+byi: i’m short-tempered, but it depends on my mood. idfk, just be really careful with it if you interact with me. i’ll casually warn you if you irritate me and that’s okay! keep yapping. i have poor social skills, but i’ll try to interact with you. i’m sensitive ash, a people-pleaser. and i have BPD so i struggle with maintaining relationships, emotional instability, and stuff like that. im blunt abt anything else i avoid conflict. i get jealous easily. just,  my. my. ego. ca. cant. h. handle. i. it. stutters. 😂 i struggle with people's tone.
+<p align="left">
+i type in full stop (using dots), im oftentimes never been so serious but if i offend you its most likely not my intention, im only ever trying to make people laugh. but sometimes i go a little way too far (if i got too comfortable) just tell me WHERE to stop uhmmm no. actually no. i have poor humors cuz im a fat chud that rubs my belly vigorously and smirks at you like the discord m (IM SO SORRY IM JUST JOKING). no
+<p align="left">
+ 
+<p align="left">
+dni: basic Dni criteria, qwel/trump/maga/ice/lanadelrey/vivzie supporter, fujoshi/fudanshi, if you fetishize queer people/femboys in any CAPACITY, if you're weird about yaoi/yuri, trollers gen go away bro, ragebaiters, boundaries-breaker (especially when its come to a sensitive/serious boundaries), TERFs/radfem
+<p align="left">
+i don’t give a single sht about hellaverse fans. BUT it’s only when YOU put on A BUTTERFLY twink your pfp or get on twitter to defend a racist btch that i have a problem with. also if you support vivzie’s actionsyou should be genuinely ashamed of yourself.      
+
+also i dont mind if a 14- interact with me just don't be weird when interacting or else im gonna ignore you
+<p align="left">
+ 
+<p align="left">
