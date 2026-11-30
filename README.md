@@ -52,4 +52,9 @@ i don’t give a single sht about hellaverse fans. BUT it’s only when YOU put 
 also i dont mind if a 14- interact with me just don't be weird when interacting or else im gonna ignore you
 <p align="left">
  
-<p align="left">
+<p align="center">
+
+
+https://github.com/user-attachments/assets/6166334f-e1f2-4baa-827a-84e9d0da3fd1
+
+
