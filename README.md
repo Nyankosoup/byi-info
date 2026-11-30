@@ -52,6 +52,15 @@ byi: i’m short-tempered, but it depends on my mood. idfk, just be really caref
 <p align="left">
 i type in full stop (using dots), im oftentimes never been so serious but if i offend you its most likely not my intention, im only ever trying to make people laugh. but sometimes i go a little way too far (if i got too comfortable) just tell me WHERE to stop uhmmm no. actually no. i have poor humors cuz im a fat chud that rubs my belly vigorously and smirks at you like the discord m (IM SO SORRY IM JUST JOKING). no
 <p align="left">
+im hyperactive when it comes to spooky month! you probably know that i. Self sgip with Frank from SM (honestly. I just love him i wanna hug him tightly p. Giggles. Also im still stuck on making my self ship sites. So bear with me okay. Okay??? also no im not self-shipping him with ME but with my OC. OC. NOT ME. REMEMBER THAT.) feel free to yap about your selfship or theories about sm (any other interest is okay too!!)!! PLEASE EI LOVE THEM. DM ME. OR JUST. ON. MY ATABOOK . PLEASE im HUNGRY. PLES. PLESSS.. PLSLSLLS.
+<p align="left">
+ 
+<p align="left">
+i stutter all of the time in calss ,i also have trouble pronouncing words SO PLS dont make fun of me for it since englsih in not. My uhmmm how do i say this. Uhhh first language??? ??? MY ENFLISH IS VERY BAD.
+<p align="left">
+ 
+<p align="left">
+I might suddenly throw off s#xual jokes when i get too comfortable. I can't help it. i don't want to tell the reason why (unless you're my closest friend i will tell you why if i wanted to because im not comfortable sharing it immediately). Please tell me if you're uncomfortable, i will stop
  
 <p align="left">
 dni: basic Dni criteria, qwel/trump/maga/ice/lanadelrey/vivzie supporter, fujoshi/fudanshi, if you fetishize queer people/femboys in any CAPACITY, if you're weird about yaoi/yuri, trollers gen go away bro, ragebaiters, boundaries-breaker (especially when its come to a sensitive/serious boundaries), TERFs/radfem
