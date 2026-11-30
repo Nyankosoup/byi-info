@@ -2,7 +2,11 @@
 <p align="left">
 
 
-https://github.com/user-attachments/assets/42ce22c2-2d8c-49ae-acdb-85531d050b0f
+
+
+https://github.com/user-attachments/assets/0a43611b-cde4-4990-bc24-c58a100966c8
+
+
 
 
 
@@ -55,6 +59,10 @@ also i dont mind if a 14- interact with me just don't be weird when interacting 
 <p align="center">
 
 
-https://github.com/user-attachments/assets/6166334f-e1f2-4baa-827a-84e9d0da3fd1
+
+
+https://github.com/user-attachments/assets/5e82c024-9fdb-4744-a5dc-8f5f438a9134
+
+
 
 
