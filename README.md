@@ -39,7 +39,12 @@ everywhere what so ever. im out of here
 
 ## info freeking ez
 
-Axel o Bunny , Asexual Femboy (do not s3xualize me or anyting bad like that please im uncomfortable with it) , Neoprns (bun (bunny pronouns)/they/he) , eng-indonesian im currently learning Japanese bear with me hi. im very shy and timid towadds peopl!! treat me with care! thanks
+Axel o Bunny , Asexual Femboy (do not s3xualize me or anyting bad like that please im uncomfortable with it) , Neoprns (bun (bunny pronouns)/they/he) , eng-indonesian im currently learning Japanese bear with me hi. im very shy and timid towadds peopl!! treat me with care! thanks (DO NOT sexualize me or calling me "submissive and brea(dable" like ew. You guys are DISGUSTING, t This also includes to the other femboy who's uncomfortable with it,please respect their boundaries. Gen.)
+<p align="left">
+ 
+<p align="left">
+ I am often inactive/non-verbal due to mental health so yea.
+also i have social anxiety really bad, please APPOARCH me FIRST PLEASE. PLEASE and if you have a problem with me PLES TELL ME DM ME ON DISCORD (souppupys_). Or. I. Im go.
 <p align="left">
  
 <p align="left">
