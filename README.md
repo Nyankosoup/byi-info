@@ -1,9 +1,14 @@
 # HELP THE KEYS ARE CHASING ME!!!,!!
 <p align="left">
-<img width="736" height="592" alt="IMG_2509" src="https://github.com/user-attachments/assets/2ff76a88-ebb1-4d0c-aec9-b9f71404ef18" />
 
 
-## pee tee PPEEEEE
+https://github.com/user-attachments/assets/42ce22c2-2d8c-49ae-acdb-85531d050b0f
+
+
+
+
+
+## pee tee pony town.
 <p align="left">
 I’m sometimes/mostly offtab, but cuddles are VERY, VERY ALLOWEDDDD (comfort cuddles!!). Go ahead!! You can still cuddle me when I’m on “IWEC,” “IWVEC,” “IWC,” “DNIUP/PARTY,” “DNIUF/DNIUC,” or anything similar to DNI. Just DO NOT interact if I’m on one of my DNI statuses
 <p align="left">
