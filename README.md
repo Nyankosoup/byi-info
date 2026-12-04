@@ -14,11 +14,11 @@ https://github.com/user-attachments/assets/0a43611b-cde4-4990-bc24-c58a100966c8
 
 ## pee tee pony town.
 <p align="left">
-I’m sometimes/mostly offtab, but cuddles are VERY, VERY ALLOWEDDDD (comfort cuddles!!). Go ahead!! You can still cuddle me when I’m on “IWEC,” “IWVEC,” “IWC,” “DNIUP/PARTY,” “DNIUF/DNIUC,” or anything similar to DNI. Just DO NOT interact if I’m on one of my DNI statuses
+I’m sometimes/mostly offtab, but cuddles are VERY, VERY ALLOWEDDDD (comfort cuddles!!). Go ahead!! You can still cuddle me when I’m on “IWEC,” “IWVEC,” “IWC,” “DNIUP/PARTY,” “DNIUF/DNIUC,” or anything similar to DNI. Just DO NOT interact if I’m on one of my DNI statuses. or yyour. you're
 <p align="left">
 
 <p align="left">
-Alsouhhhh, I BITE. Interact with caution / EXTREME caution, especially when I’m not in the mood. If you’re gonna cuddle, please don’t ask I don’t mind at all! But if you see me with friends ask them if they’re comfortable first (even tho they have ch yea)
+Alsouhhhh, I BITE (a little). Interact at your own risk, especially when I’m not in the mood. If you’re gonna cuddle, please don’t ask I don’t mind at all! But if you see me with friends ask them if they’re comfortable first (even tho they have ch yea)
 <p align="left">
 
 <p align="left">
