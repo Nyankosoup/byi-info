@@ -26,7 +26,7 @@ ________
 <p align="left">
 im spotted under bakery (cuddling w bear heh. haha ahahahahahahah HAH hi bear!), the pumpkin patch/farm (spooky month area), docks and library, in UT/DR fandom.. im just.  everywhere what so ever. im out of here 
 
-## info freeking ez
+## uhhhhh
 
 Axel o Bunny , Asexual Femboy (do not s3xualize me or anyting bad like that please im uncomfortable with it) , Neoprns (bun (bunny pronouns)/they/he) , eng-indonesian im currently learning Japanese bear with me hi. im very shy and timid towadds peopl!! treat me with care! thanks (DO NOT sexualize me or calling me "submissive and brea(dable" like ew. You guys are DISGUSTING, t This also includes to the other femboy who's uncomfortable with it,please respect their boundaries. Gen.)
 <p align="left">
@@ -52,6 +52,8 @@ i stutter all of the time in calss ,i also have trouble pronouncing words SO PLS
 I might suddenly throw off s#xual jokes when i get too comfortable. I can't help it.Please tell me if you're uncomfortable. i will stop
 <p align="left">
  
+<p align="left">
+I also have a GOD AWFULFULFIL memory abt something so please respect it as I don't remember shit past a speciifc point unless it was stupid or stuff but its fine i can atleast. try to remember it i guess???
 <p align="left">
  
 <p align="left">
